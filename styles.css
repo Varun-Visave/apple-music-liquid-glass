@@ -154,3 +154,16 @@ html.lg-on.lg-ambient #lg-ambient { display: block; }
     padding-top: 6px !important;
     width: 100% !important;
 }
+
+.contextual-menu {
+  padding: 0;
+  min-width: var(--ctxmenu-item-min-width, 185px);
+  max-width: var(--ctxmenu-item-max-width, 350px);
+  display: block;
+  position: fixed;
+  z-index: var(--ctxmenu-z-index-override, var(--ctxmenu-z-index, 5));
+  top: var(--ctxmenu-top);
+  bottom: var(--ctxmenu-bottom);
+  left: var(--ctxmenu-left, 0);
+  border-radius: 22px;
+}

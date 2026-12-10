@@ -1,5 +1,5 @@
 const api = typeof browser !== 'undefined' ? browser : chrome;
-const DEFAULTS = { enabled: true, blur: 22, saturation: 180, tint: 12, radius: 22, ambient: true, specular: true, extra: '' };
+const DEFAULTS = { enabled: true, blur: 22, saturation: 180, tint: 2, radius: 22, ambient: true, specular: true, extra: '' };
 const units = { blur: 'px', saturation: '%', tint: '%', radius: 'px' };
 
 function bind(key, el) {
